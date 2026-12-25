@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galaxy Drop</title>
+<meta name="description" content="Galaxy Drop is a space-themed merge puzzle game: drop matching orbs, merge them into planets and suns, and make a galaxy.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="Galaxy Drop app icon">
+  <h1>Galaxy <span>Drop</span></h1>
+  <p class="tag">Match two. Make a galaxy.</p>
+  <div class="card invite" id="invite" hidden>
+    <h2 id="invT">A friend invited you</h2>
+    <p id="invD"></p>
+    <p class="code" id="invC" hidden></p>
+    <a class="btn" id="getApp" href="#">Coming soon to the App Store</a>
+    <p class="muted" id="invHow"></p>
+  </div>
+  <div class="card">
+    <p>Drop matching orbs into the jar and merge them into bigger ones: sparks become moons, moons become planets, all the way up to suns, novas and a swirling galaxy. Play the daily challenge, challenge friends with the exact same drops, and collect premium skins.</p>
+    <p class="muted">Coming soon to the App Store.</p>
+  </div>
+  <h2>Support</h2>
+  <p>Questions, bugs or data requests: <a href="mailto:galaxydropgame@gmail.com">galaxydropgame@gmail.com</a></p>
+  <p><a href="privacy.html">Privacy policy</a></p>
+</main>
+<script>
+(function(){
+  var APP_STORE = ''; // the App Store link goes here after launch
+  var h = location.hash || '', m, show = false;
+  var $ = function(id){ return document.getElementById(id); };
+  if ((m = h.match(/^#ref-([A-Za-z0-9]{6})$/))) {
+    show = true; $('invT').textContent = 'A friend invited you';
+    $('invD').textContent = 'You each get 400 free Stardust when you play your first game. Install Galaxy Drop, then enter this code under Invite friends:';
+    $('invC').textContent = m[1].toUpperCase(); $('invC').hidden = false;
+  } else if ((m = h.match(/^#sq-([A-Za-z0-9]{6})$/))) {
+    show = true; $('invT').textContent = "You're invited to a squad";
+    $('invD').textContent = 'Compete with your friends on a weekly leaderboard. Install Galaxy Drop, then join with this squad code:';
+    $('invC').textContent = m[1].toUpperCase(); $('invC').hidden = false;
+  } else if (/^#ch-\d/.test(h)) {
+    show = true; $('invT').textContent = 'You got challenged';
+    $('invD').textContent = 'Same drops, same jar. Can you beat their score? Install Galaxy Drop, then tap the challenge link again.';
+  } else if (/^#bt-\d/.test(h)) {
+    show = true; $('invT').textContent = 'Battle request';
+    $('invD').textContent = 'Your friend wants a Galaxy Drop battle. Install the game, then tap the battle link again to play against their run.';
+  }
+  if (!show) return;
+  $('invite').hidden = false;
+  if (APP_STORE) { $('getApp').textContent = 'Get Galaxy Drop on the App Store'; $('getApp').href = APP_STORE; }
+  else { $('getApp').removeAttribute('href'); $('getApp').className = 'btn off'; }
+  $('invHow').textContent = 'Already have Galaxy Drop? Open this link on your iPhone and it goes straight to the game.';
+})();
+</script>
+</body>
+</html>

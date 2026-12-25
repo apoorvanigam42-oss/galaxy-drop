@@ -12,3 +12,8 @@ a{color:#ffcf3f}
 .tag{font-family:Fredoka,sans-serif;font-size:20px;color:#d9d1ff;margin:0 0 24px}
 .card{background:rgba(255,255,255,.07);border-radius:18px;padding:20px 22px;margin:16px 0}
 .muted{color:#b9aee8;font-size:15px}
+.invite{text-align:center;border:1.5px solid rgba(255,207,63,.45);background:rgba(255,207,63,.08)}
+.invite h2{margin:4px 0 6px;color:#fff}
+.code{font-size:34px;font-weight:700;letter-spacing:.18em;color:#ffcf3f;margin:8px 0}
+.btn{display:inline-block;margin:8px 0;padding:13px 26px;border-radius:999px;background:#ffcf3f;color:#1c1240;font-weight:700;text-decoration:none}
+.btn.off{background:rgba(255,255,255,.14);color:#ece6ff}
