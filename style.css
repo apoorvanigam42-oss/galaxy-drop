@@ -1,0 +1,14 @@
+@font-face{font-family:Fredoka;font-weight:500;src:url(f500.woff2)}
+@font-face{font-family:Fredoka;font-weight:700;src:url(f700.woff2)}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#3a2489,#160d3c 60%,#0b0622);color:#ece6ff;font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+h1,h2{font-family:Fredoka,system-ui,sans-serif;line-height:1.1;color:#fff}
+h1{font-size:44px;margin:16px 0 8px}h1 span{color:#ffcf3f}
+h2{font-size:22px;margin:32px 0 8px}
+a{color:#ffcf3f}
+.icon{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.tag{font-family:Fredoka,sans-serif;font-size:20px;color:#d9d1ff;margin:0 0 24px}
+.card{background:rgba(255,255,255,.07);border-radius:18px;padding:20px 22px;margin:16px 0}
+.muted{color:#b9aee8;font-size:15px}
